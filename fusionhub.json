@@ -1,15 +1,17 @@
 {
-  "id": "meu-jogo",
-  "nome": "Meu Jogo",
-  "frase": "Uma frase curta que dá vontade de jogar.",
-  "descricao": "Conte em um ou dois parágrafos como é o jogo. Diga se precisa de internet ou de conta.\n\nEste é o segundo parágrafo.",
+  "id": "kart-brasil",
+  "nome": "Kart Brasil",
+  "frase": "Corrida de kart pelo Brasil com tatu, capivara e os lutadores do Luta Brasil.",
+  "descricao": "Kart Brasil é uma corrida de kart com câmera atrás do kart, em pixel art no estilo do Super Nintendo.\n\nSão 6 pilotos: o Tatu do Tatu Turbo, a Capivara da Capivara Gulosa e Tião Ginga, Lampejo, Duda e Tanque do Luta Brasil. Cada um tem velocidade, aceleração, curva e peso diferentes.\n\nCorra em 4 pistas: Copacabana, o Sertão, a Amazônia e São Paulo à noite. Pegue as caixas verde e amarelas para ganhar itens: coco, chinelo voador, poça de dendê e café turbo. Derrape nas curvas para ganhar turbo.\n\nModos: Campeonato de 4 corridas contra o computador (50cc, 100cc e 150cc), Corrida livre, 2 jogadores em tela dividida no PC e Online, com salas por código para correr com um amigo pela internet.\n\nNo PC, jogue com teclado ou controle. No celular, o kart acelera sozinho e você usa os botões na tela.",
   "novidades": [
     "Primeira versão."
   ],
   "capa": "imagens/capa.jpg",
   "telas": [
     "imagens/tela1.jpg",
-    "imagens/tela2.jpg"
+    "imagens/tela2.jpg",
+    "imagens/tela3.jpg",
+    "imagens/tela4.jpg"
   ],
-  "programa": "MeuJogo.exe"
+  "programa": "KartBrasil.exe"
 }
